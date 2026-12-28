@@ -1,0 +1,13 @@
+/plugin/out/
+*.obj
+*.exp
+*.lib
+*.pdb
+*.exe
+*.asi
+*.dll
+*.mp3
+*.rpf
+*.tsv
+*.lsix
+*.zip
